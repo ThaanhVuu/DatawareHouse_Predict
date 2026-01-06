@@ -1,0 +1,43 @@
+{
+
+  "Total_Monthly_Spend": {
+
+    "min": 0,
+
+    "max": 111637686
+
+  },
+
+  "Frequency_Total": {
+
+    "min": 1,
+
+    "max": 45
+
+  },
+
+  "Amount_Entertainment": {
+
+    "min": 0,
+
+    "max": 49191865
+
+  },
+
+  "Amount_Food": {
+
+    "min": 0,
+
+    "max": 37458688
+
+  },
+
+  "Amount_Shopping": {
+
+    "min": 0,
+
+    "max": 117800078
+
+  }
+
+}
