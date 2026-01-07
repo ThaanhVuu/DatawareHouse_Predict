@@ -25,10 +25,9 @@ export function useSpendingStats(year?: string) {
             setError(null);
 
             try {
-                const res = await axios.get("/api/metabase/get-stats", {
+                const res = await axios.get("/api/spending/get-stats", {
                     params: {year}
                 });
-                console.log(res)
 
                 if (!cancelled) {
                     setStats(res.data);

@@ -23,9 +23,6 @@ export default function PredictTotalSpendComponent() {
                 Kết quả dự báo mang tính tham khảo, hỗ trợ
                 trong việc quản lý và lập kế hoạch tài chính.
             </p>
-            <h5 className="fw-semibold mt-4">
-                Dự đoán
-            </h5>
 
             <form className="row g-3" onSubmit={handleSubmit}>
                 <div className="col-auto">
@@ -48,7 +45,6 @@ export default function PredictTotalSpendComponent() {
             {/* CARD KẾT QUẢ – CHỈ HIỆN KHI CÓ DỮ LIỆU */}
             {result && (
                 <div>
-                    <h6>Dự đoán chi tiêu cho tháng tiếp theo:</h6>
                     <div className={"row row-cols-1 row-cols-md-2 row-cols-xl-2 g-3 mb-3"}>
                         <div className={"col"}>
                             <KpiCard

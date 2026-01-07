@@ -7,7 +7,7 @@ import {useSpendingStats} from "@/features/data-analyst/hooks/useSpendingStats";
 import {KpiCard} from "@/components/card/KpiCard";
 import {useYearFilter} from "@/features/data-analyst/hooks/useYearFilter";
 
-export default function KpiCardLayout() {
+export function KpiCardLayout() {
     const {year} = useYearFilter();
     const {stats, loading} = useSpendingStats(year);
 

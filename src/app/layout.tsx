@@ -28,6 +28,7 @@ export default function RootLayout({children}: Readonly<{ children: React.ReactN
     const items: NavItem[] = [
         {label: "Introduction", href: "#introduction"},
         {label: "Analytics", href: "#data-analyst"},
+        {label: "Predict", href: "#predict"},
         {label: "About", href: "#footer"}
     ];
 

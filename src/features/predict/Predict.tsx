@@ -2,7 +2,7 @@ import PredictTotalSpendComponent from "@/features/predict/components/PredictTot
 
 export default function Predict() {
     return (
-        <section id={"section"} className={"container mb-5"}>
+        <section id={"predict"} className={"container mb-5"}>
             <hr className=" border-2"/>
             <h3 className={"fw-bold my-3"}>Khai phá dữ liệu</h3>
             <hr className=" border-2"/>

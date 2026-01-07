@@ -1,4 +1,8 @@
-import KpiCardLayout from "@/features/data-analyst/layouts/KpiCardLayout";
+import {KpiCardLayout} from "@/features/data-analyst/components/KpiCardLayout";
+import {TotalSpentPeriodChart} from "@/features/data-analyst/components/TotalSpentPeriodChart";
+import {TotalSpentOnAge} from "@/features/data-analyst/components/TotalSpentOnAge";
+import {PieAccountType} from "@/features/data-analyst/components/PieAccountType";
+import {TotalSpentOnCate} from "@/features/data-analyst/components/TotalSpentOnCate";
 
 export default function DataAnalyst() {
     return (
@@ -7,7 +11,10 @@ export default function DataAnalyst() {
             <h3 className={"fw-bold my-3"}>Khám phá dữ liệu</h3>
             <hr className="border-2"/>
             <KpiCardLayout/>
-            <h4 className={"fw-bold my-4"}>Biểu đồ xu hướng</h4>
+            <TotalSpentPeriodChart/>
+            <TotalSpentOnAge/>
+            <PieAccountType/>
+            <TotalSpentOnCate/>
         </section>
     );
 }

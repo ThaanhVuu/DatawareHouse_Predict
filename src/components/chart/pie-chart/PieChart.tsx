@@ -90,7 +90,15 @@ export function ReusablePieChart({
                     </Pie>
 
                     <Tooltip
-                        formatter={(value) => valueFormatter(value as number)}
+                        // formatter={(value) => valueFormatter(value as number)}
+                        formatter={(value, name, props) => {
+                            const percent = props?.payload?.percent ?? 0;
+
+                            return [
+                                `${valueFormatter(value as number)} (${(percent * 100).toFixed(1)}%)`,
+                                name
+                            ];
+                        }}
                     />
                     <Legend/>
                 </PieChart>
